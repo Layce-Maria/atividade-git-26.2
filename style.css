@@ -52,3 +52,16 @@ body {
     border-radius: 4px;
     font-size: 1rem;
 }
+
+.enviar-button button {
+    padding: 9px 22px;
+    font-size: 1rem;
+    border: 1px solid #474444;
+    border-radius: 4px;
+    
+}
+
+.enviar-button {
+    display: flex;
+    justify-content: center;
+}
